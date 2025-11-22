@@ -1,0 +1,3 @@
+# Файл: requirements.txt
+Flask
+mysql-connector-python
